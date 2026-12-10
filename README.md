@@ -66,4 +66,23 @@ The failure scenarios in this project are deliberately simulated for testing and
 
 To explore practical AI agent observability and demonstrate how developers can identify incorrect outputs, investigate execution errors, and validate agent responses.
 
+## Trace Evidence
+
+The following screenshots show the three debugging scenarios tested in this project.
+
+### 1. Successful Agent Response
+The agent returned the correct product price and stock information.
+
+![Successful Trace](screenshots/01_successful_trace.png)
+
+### 2. Incorrect Agent Response
+A deliberately incorrect product price was returned and detected by the validation check.
+
+![Incorrect Response](screenshots/02_incorrect_response.png)
+
+### 3. Simulated Tool Failure
+A simulated inventory service connection error was captured in TraceRoot.
+
+![Tool Failure](screenshots/03_tool_failure.png)
+
 **Author:** Gaurav Mahajan
